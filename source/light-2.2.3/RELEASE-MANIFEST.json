@@ -1,0 +1,16 @@
+{
+  "version": "2.2.3",
+  "gameplay": "TESTED: owner accepted installed rc.1 configuration; stable gameplay unchanged",
+  "date": "2026-11-02",
+  "distribution": "Public release 2.2.3",
+  "archives": [
+    {
+      "archive": "One-Key-Light-v2.2.3.7z",
+      "sha256": "41f210ea4dbf1ff949835340fcc8e80fe704fa1f51e9e8b0533137d96bfbbb2f"
+    },
+    {
+      "archive": "Unified-Player-Light-Controls-v2.2.3.7z",
+      "sha256": "238a62e66661480880a8d03cecbcf25e2bda4aa8dcc96099a65ae307cec41306"
+    }
+  ]
+}

@@ -44,3 +44,12 @@ Tap/Double availability, restored ON/OFF sound feedback and retained laser fixes
 Owner-confirmed on rc.7; stable changes labels/docs only. Existing permissions and
 notices cover the same integrated derivatives; no new third-party source/artwork.
 Portable corresponding source and exact inputs: `source/light-2.2.0`.
+
+## November 2 — Light 2.2.3
+
+Existing scoped notices and license texts are preserved. New first-party adapters
+call separately installed FDDA and Scripted Lasers APIs. Their complete source,
+models, textures, sounds and animation assets are not newly bundled. The Borksy
+facade remains within the existing derivative permission. Preferred modules and
+the new narrow generator are included in source/light-2.2.3 with reproducible
+retained inputs. No engine or private machine data is included.

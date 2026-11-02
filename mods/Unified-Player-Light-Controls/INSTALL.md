@@ -1,41 +1,47 @@
-# Install or update Light 2.2.2
+# Light controls 2.2.3
 
-1. Save and close GAMMA and MO2. Keep a pre-update save and your current Light mods.
-2. Install each .7z through MO2 as a new mod. If using both Light mods, update both
-   to 2.2.2 and choose the same headlamp backend and integrations in both installers.
-3. Select only integrations whose dependencies are installed. Keep existing backend
-   choices when upgrading. The installers do not supply complete dependencies.
-4. Disable the replaced Light entries and enable the new ones at their previous
-   relative priorities. Keep later compatibility overrides in their existing order.
-   Check conflicts: an older light script winning over the new pair can hide changes.
-5. Keep existing MCM settings and keybinds; no reset or new game is required by this
-   update. Open One Key Light > Controls to configure Momentary Hold and modifiers.
+Fixes the headlamp switching on immediately before its animation reached the
+switch event in the inspected ALAO + FDDA stack. White/IR output and feedback now
+follow FDDA's existing event; motion and timing remain owned by FDDA.
 
-One Key and Unified also work separately. Without Unified, advanced AUTO and
-linked-mode controls are unavailable. Headlamps remain OFF/ON; supported weapon
-lights and lasers retain AUTO when using Unified.
+Adds optional Scripted Lasers compatibility with Borksy Laser Settings 2.7.
+Light recognizes an attached laser on the current weapon instance, keeps model
+ON/OFF animation aligned with output, and retains AUTO/ADS and momentary controls.
+Borksy continues to own beam/dot brightness, color and width. Existing native
+lasers, sprint controls, NVG linking, sounds and saved preferences are retained.
+No shader or engine change, IR-laser feature, or new keybind is introduced.
 
-## Animation continuity check
+The owner confirmed the installed matched 2.2.3-rc.1 pair with Scripted Lasers 0.2
+works correctly on November 2, 2026. Status: TESTED for that configuration.
+Stable gameplay source is unchanged apart from display versions. 156 retained
+and 16 targeted Lua 5.1/LuaJIT checks passed; this is not a claim that every gun,
+installer combination or dependency-uninstall path was individually played.
 
-With Weapon Light ON, reload and inspect; repeat White/IR and NVG Linked.
-Check inventory/PDA with the weapon visible and holstered, then Momentary Hold
-release/cancel and sounds. AUTO can switch off when you leave its aiming policy.
+## Install and order
 
-## Sprint controls
+Save and close GAMMA/MO2. Keep the previous Light pair and a pre-addon save.
+Install as separate mods; when using both Light mods, update both to 2.2.3 and
+keep matching FOMOD backend/integration choices. Select only installed integrations.
+No Light settings reset or new game is required for the Light update.
 
-For normal gestures while holding Shift, disable Shift Actions. If the active
-Quick Menu modifier shortcut also uses Shift, change or disable that shortcut.
-Enabled modifier groups use their own bindings, even if an action is None.
+Scripted Lasers is optional and installed separately: [Verdatim's inspected 0.2
+source](https://github.com/Verdatim25/Scripted-Lasers/tree/f86afec535c3868af7c89e2a37f7b4c838b36419). Select Laser Settings integration in Light for this combination.
+In MO2's left pane, Light's laser overrides must win over Scripted Lasers and
+Borksy Laser Settings. Keep existing later compatibility patches in their
+established order and check the winning files. Light must provide
+`zzz_bas_laser_control.script` and `ver_laser_control_monkey_patch.script`.
+ALAO may retain its `actor_effects.script`; the new adapter uses installed FDDA.
+No complete Scripted Lasers package, attachment models or textures are bundled.
 
-## Quick check
+## Quick check and rollback
 
-From an OFF weapon light, hold past the threshold: it should turn on with one
-click and turn off with one click on release. Tap and Double Tap still perform
-their own actions. Repeat with the desired modifier, NVGs and laser combination.
-Apply and reopen Controls after changing a modifier enable checkbox.
+Check White/IR headlamp switch timing and sounds, then an attached laser's ON/OFF,
+AUTO/ADS, momentary release and detach behavior. Keep upstream Debug and Enable
+Keybinds disabled for normal play to avoid its positioning controls.
 
-## Rollback
-
-Close the game and MO2, disable both new entries and re-enable your previous pair
-at the same priorities. Use your preserved pre-update save if investigating a
-save-related problem. Do not mix an old One Key version with a new Unified version.
+For Light rollback, close GAMMA/MO2, disable both new entries and re-enable the
+previous matched pair. Removing Scripted Lasers is a separate save concern:
+its cleanup/migration is unverified, so restore a pre-addon save when rolling it
+back. Preserve newer saves separately; merely disabling it is not verified repair.
+The newer rangefinder HUD and every supported weapon variant are outside this
+acceptance claim. Full [requirements and installation](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/tree/main/mods).

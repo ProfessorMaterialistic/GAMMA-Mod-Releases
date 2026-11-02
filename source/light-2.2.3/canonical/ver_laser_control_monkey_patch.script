@@ -1,0 +1,10 @@
+-- First-party compatibility replacement for Scripted Lasers' BaS toggle shim.
+-- Attachment manager/assets stay upstream and separately installed. Light's
+-- physical setter presents the model after Borksy/3DSS output gating, including
+-- momentary/AUTO transitions; running the original toggle wrapper would replay
+-- that motion and infer the opposite state from shader_param_6.
+-- Supported upstream: Verdatim25/Scripted-Lasers f86afec (0.2).
+local laser=light_compat.module("zzz_bas_laser_control")
+if laser and laser.light_has_laser then
+    laser.has_laser=laser.light_has_laser
+end

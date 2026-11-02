@@ -13,3 +13,8 @@ See [license notices](LICENSE-NOTICES.md), [modifications](MODIFICATIONS.md) and
 [corresponding source](SOURCE-AVAILABILITY.md). No affiliation or endorsement is implied.
 
 [Overview](README.md) · [Global credits](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/blob/main/CREDITS.md)
+
+- **Verdatim:** optional [Scripted Lasers](https://github.com/Verdatim25/Scripted-Lasers/tree/f86afec535c3868af7c89e2a37f7b4c838b36419), installed separately.
+- **lizzardman / FDDA and Bodycam LAM2 contributors:** separately installed
+  animation lifecycle used by the first-party Light adapter; no implementation
+  or animation assets are bundled by this update.

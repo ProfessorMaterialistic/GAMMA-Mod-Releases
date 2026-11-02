@@ -1,0 +1,60 @@
+-- FDDA owns motion and switch timing. Light owns the pending target and feedback.
+-- Use the installed action factory: no copied delay or replacement animation.
+function start()
+    local fdda=light_compat.module("z_liz_fdda_redone_headlamp")
+    local scheduler=light_compat.module("lam2")
+    if not fdda or not fdda.get_template_action_torch_toggle or not scheduler or not scheduler.add_action then return nil end
+    if not actor_effects or not actor_effects.allow_animation() then return false end
+    local detector=db.actor:active_detector()
+    if detector and detector:section()=="device_flashlight" then return false end
+    local weapon=db.actor:active_item()
+    if weapon and not detector and axr_main.weapon_is_zoomed and not IsPistol(weapon,nil) then
+        local action=bind_to_dik(key_bindings.kWPN_ZOOM)
+        if get_console():get_bool("wpn_aim_toggle") then level.press_action(action)
+        else level.release_action(action) end
+    end
+    local token=light_compat.animation_token()
+    local action=fdda.get_template_action_torch_toggle(not detector)
+    local execute,leave,skip=action.on_execute,action.on_exit,action.on_skip
+    action.on_execute=function(self,time)
+        if not light_compat.animation_current(token) then return end
+        -- The upstream switch callback is synchronous. Substitute only its native
+        -- toggle and click, restoring both even on error. Feedback follows the
+        -- committed White/IR target, retaining IR's sound preference.
+        local toggle,sound=item_device.toggle_torch,sound_object
+        local switched=false
+        item_device.toggle_torch=function() switched=true end
+        _G.sound_object=setmetatable({s2d=sound.s2d},{__call=function() return {play=function() end} end})
+        local ok,result=pcall(execute,self,time)
+        item_device.toggle_torch=toggle
+        _G.sound_object=sound
+        if not ok then error(result) end
+        if switched then light_compat.animation_switch() end
+        return result
+    end
+    action.on_exit=function(self)
+        if leave then leave(self) end
+        light_compat.animation_complete(token)
+    end
+    action.on_skip=function(self)
+        if skip then skip(self) elseif leave then leave(self) end
+        light_compat.animation_complete(token)
+    end
+    -- A load/reset may invalidate an action while it waits behind another FDDA
+    -- action. Do not replay that stale animation or release another action's locks.
+    local enter,run,exit=action.enter,action.execute,action.exit
+    if enter and run and exit then
+        local entered=false
+        action.enter=function(self)
+            if light_compat.animation_current(token) then entered=true;return enter(self) end
+        end
+        action.execute=function(self,time)
+            if not light_compat.animation_current(token) then return scheduler.states.success end
+            return run(self,time)
+        end
+        action.exit=function(self) if entered then return exit(self) end end
+    end
+    actor_effects.torch_anm_state=1
+    scheduler.add_action(action)
+    return true
+end

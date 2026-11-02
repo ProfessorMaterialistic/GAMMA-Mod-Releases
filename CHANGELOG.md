@@ -1,3 +1,9 @@
+# November 2, 2026 — Light 2.2.3
+
+- Owner accepted headlamp timing repair and optional Scripted Lasers integration.
+- Published portable corresponding source and updated installation/compatibility notes.
+- Published matched .7z downloads, version tags and SHA-256 checksums after explicit release authorization.
+
 # October 19, 2026 — Light 2.1.2
 
 - Release both owner-accepted Light mods with the supported ADS-transition fix.

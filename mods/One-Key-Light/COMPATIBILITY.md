@@ -1,11 +1,14 @@
-# Compatibility and dependencies — 2.2.2
+# Compatibility and dependencies — 2.2.3
 
-The earlier 2.2.1-rc.1 pair was owner-tested in GAMMA. The 2.2.2 sprint fix
-has automated validation; its gameplay retest is pending. That prior setup uses Soy Adjustable Headlamps 1.0, Laser Settings 2.7, UTLF 1.0.2 plus
-Soy UTLF IR 1.03, and Soy IR Headlamps 1.3.0 with its NVG illuminator. GAMMA and
-MCM are required. Install selected dependencies separately; use matching FOMOD
-choices in both Light mods. Native/G2X and standalone combinations retain local
-regression coverage but are not newly claimed as separately gameplay-tested.
+The owner accepted the matched 2.2.3-rc.1 pair with Scripted Lasers 0.2,
+Laser Settings 2.7, ALAO Refreshed Pass 2026.10.30, installed FDDA and Bodycam
+LAM2 in the existing GAMMA setup on November 2, 2026. Stable gameplay source is
+identical apart from display labels. This is general acceptance of that installed
+configuration, not individual certification of every weapon or FOMOD choice.
+The configured engine is the owner's existing DX12 build; no engine is supplied
+or asserted as a universal requirement. Historical engine records below describe
+earlier tests. Soy Adjustable 1.0, UTLF 1.0.2 + Soy UTLF IR 1.03, and Soy IR
+Headlamps 1.3.0 remain the selected integrations. Install dependencies separately.
 
 OFF/ON/AUTO, NVG routing, battery and equipment gates remain unchanged. Missing
 IR equipment fails dark. There is no supported IR-laser implementation. No custom
@@ -42,7 +45,7 @@ base Anomaly and other modpacks are unverified. No universal minimum API is asse
 | Borksy Laser Settings 2.7, BaS-compatible laser support and laser-capable weapon | OPTIONAL INTEGRATION for laser controls |
 | MGI/MGUI 0.3.4 | OPTIONAL INTEGRATION for GUI launchers; core works without it |
 | Native/G2X presets | OPTIONAL INTEGRATION; assets installed separately |
-| Matching companion 2.1.2 | OPTIONAL INTEGRATION; no third mandatory core |
+| Matching companion 2.2.3 | OPTIONAL INTEGRATION; no third mandatory core |
 | Python, Lupa Lua 5.1, Pillow, 7-Zip | DEVELOPMENT ONLY; never runtime requirements |
 
 Laser Settings lists BaS as a prerequisite; use GAMMA’s installed compatible
@@ -56,3 +59,14 @@ separate gameplay acceptance of every installer combination is not claimed.
 
 MO2 order and conflict handling: see [INSTALL.md](INSTALL.md).
 Dependency downloads: [official source index](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/blob/main/docs/DEPENDENCIES.md).
+
+## Scripted Lasers scope
+
+Inspected upstream: [0.2 commit](https://github.com/Verdatim25/Scripted-Lasers/tree/f86afec535c3868af7c89e2a37f7b4c838b36419). Light reads upstream's per-instance
+attachment state and supplies its small toggle shim; upstream owns attachment
+items, models and saves. Borksy owns beam/dot settings and shader output.
+Light must win both laser-control scripts in MO2. No upstream assets are bundled.
+Keep upstream debug/positioning keybinds off in normal play. No IR-laser feature
+is added. Rangefinder HUD and dependency removal/migration are unverified.
+Use a pre-addon save for Scripted Lasers rollback. Native/G2X and standalone
+paths have local regression coverage without a new per-combination gameplay claim.

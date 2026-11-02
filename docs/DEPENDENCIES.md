@@ -16,9 +16,10 @@ These are separately installed dependencies. The Light packages include modified
 | Soy UTLF IR Mode | 1.03 with UTLF 1.0.2, conditional for weapon IR | [Official Proprietary-labelled author upload](https://www.moddb.com/mods/stalker-anomaly/addons/soys-ir-mode-for-universal-tactical-light-framework); exact archive checksum matched; the modified integration has separate GPL-compatible redistribution permission and scoped notices |
 | Soy IR Headlamps | 1.3.0 with NVG illuminator, conditional for IR headlamp | [Official MIT-labelled author upload](https://www.moddb.com/mods/stalker-anomaly/addons/ir-headlamp); exact locally tested same-version archive differs from current upload. [Recorded author thread](https://discord.com/channels/912320241713958912/1532841384732659873) remains a discovery link |
 | Borksy Laser Settings | 2.7, conditional for laser integration; requires MCM and compatible BaS/laser support | [Official author release](https://www.moddb.com/mods/laser-settings/downloads/laser-settings-v2-7) |
+| Scripted Lasers / Verdatim | Optional 0.2 integration with Laser Settings 2.7; install separately, Light laser scripts must win; keep pre-addon save | [Inspected upstream](https://github.com/Verdatim25/Scripted-Lasers/tree/f86afec535c3868af7c89e2a37f7b4c838b36419) |
 | MGI/MGUI Conditional Integration Fix | 0.3.4, optional GUI launchers | Exact author distribution URL not verified. [GAMMA community entry](https://discord.gg/stalker-gamma) is a discovery/help link |
 | Native / G2X | Installer alternative, using separately installed presets | No extra Soy dependency. Exact preset package URL not verified; retain the supported GAMMA setup rather than substituting an arbitrary package |
-| Companion Light mod | Optional, matching 2.1.0 and identical FOMOD choices | [One Key](../mods/One-Key-Light/README.md) / [Unified](../mods/Unified-Player-Light-Controls/README.md); matching 2.1.0 downloads are live |
+| Companion Light mod | Optional, matching 2.2.3 and identical FOMOD choices | [One Key](../mods/One-Key-Light/README.md) / [Unified](../mods/Unified-Player-Light-Controls/README.md); matching 2.2.3 downloads and source are available |
 
 ## Verification limits
 

@@ -1,8 +1,7 @@
-# Corresponding source — Light 2.2.2
+# Corresponding source — Light 2.2.3
 
-Preferred maintained modules, transformation generators, readable retained inputs
-and original drawing source are available in the [versioned source tree](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/tree/one-key-light-v2.2.2/source/light-2.2.2).
-Run `python reproduce.py` from a clean source copy to reproduce both full package
-trees. Python 3 is a build dependency only; Pillow is needed only to redraw art.
-Full upstream gameplay dependencies are installed separately. Preserve credits,
-license texts, permission notices and modified-source disclosures.
+Preferred modules, patch generators, retained readable inputs and original art
+source: [portable source](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/tree/main/source/light-2.2.3).
+Run `python reproduce.py` from a clean copy with Python 3 to reproduce both
+package trees and verify all member hashes. Dependencies are installed separately.
+Preserve scoped licenses, credits and modification notices.

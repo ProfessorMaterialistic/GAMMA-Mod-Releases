@@ -1,0 +1,34 @@
+-- Optional integration only. Upstream owns items, saved attachment records and
+-- model creation/removal. Borksy remains the only beam/dot shader writer.
+local presented_model,presented_enabled
+function attachment(weapon)
+    local upstream=light_compat.module("ver_laser_scripted_attachments")
+    if not upstream or not weapon or not weapon.name or not se_load_var then return nil end
+    local record=se_load_var(weapon:id(),weapon:name(),"ver_laser")
+    if type(record)~="table" or type(record.section)~="string" then return nil end
+    if not ini_sys:section_exist(record.section) or not ini_sys:r_bool_ex(record.section,"ver_laser",false) then return nil end
+    return record,upstream
+end
+function has_laser(section,native)
+    if native(section) then return true end
+    local weapon=light_backends.weapon()
+    return weapon~=nil and weapon:section()==section and attachment(weapon)~=nil
+end
+function present(enabled)
+    local weapon=light_backends.weapon()
+    local record,upstream=attachment(weapon)
+    local entry=record and upstream.wpn_table and upstream.wpn_table[weapon:id()]
+    local model=entry and entry[1]
+    if not model then presented_model=nil;presented_enabled=nil;return end
+    if rawequal(model,presented_model) and enabled==presented_enabled then return end
+    presented_model,presented_enabled=model,enabled
+    if not ini_sys:r_bool_ex(record.section,"on_anim",false) or not model.play_motion then return end
+    local motion=(enabled or ini_sys:r_bool_ex(record.section,"play_anim_for_on_and_off",false)) and "idle_on" or "idle"
+    local ok,err=pcall(model.play_motion,model,motion,false,1)
+    if not ok then light_compat.warn("scripted-laser-motion",err) end
+end
+function reset() presented_model=nil;presented_enabled=nil end
+function on_game_start()
+    RegisterScriptCallback("load_state",reset)
+    RegisterScriptCallback("on_game_load",reset)
+end

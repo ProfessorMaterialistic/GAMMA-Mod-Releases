@@ -1,3 +1,16 @@
+# Modified source — Light 2.2.3
+
+Bling / ProfessorMaterialistic adds narrow first-party FDDA switch-event and
+Scripted Lasers adapters. Light retains pending intent; FDDA retains its motion
+and event timing. Upstream Scripted Lasers owns attachment state; the integration
+uses that state and Borksy remains the shader writer. A generated Borksy facade
+patch preserves native capability and synchronizes optional model animation.
+The replacement toggle shim avoids upstream duplicate/inverted model feedback.
+No upstream model/texture/audio, attachment manager or FDDA implementation is
+copied into this update. Existing component notices remain applicable.
+
+## Earlier modifications
+
 # Modified source — Light 2.2.2
 
 Bling / ProfessorMaterialistic corrects disabled-modifier input dispatch in
