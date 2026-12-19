@@ -1,0 +1,27 @@
+{
+  "goat": {
+    "owc_laser_controls": "6844a55df699fa6d334b47f8f9422b036ebcb9daf8839c5adcaa962e3ec3b480",
+    "owc_rail_accessories": "66973daa9ff346470611a7eff2b2ae7907be4636a7779e4a3cec9189056c4246",
+    "utlf_input": "cae825156db5c55a6d29c49627f9e7b58569d602c2efe23997fd2266254b7d0d",
+    "utlf_battery": "f3887899acecfbb1ec1daf880f91025b5b9729f48be59113faa9938605ddcf74",
+    "utlf_core": "0774dec596c67729e42b714fd585c0fc0e37999871ccba3c3de159984bbf1c32",
+    "utlf_items": "ec3a1aecae70fde1bd66319da195ff0b7ed6b8a2f8034698c62ba10d4d05c9f3",
+    "ver_laser_control_monkey_patch": "4de8744485b07323fbb9632a12ac23085faafedce801375514b6e3330e3a7227",
+    "utlf_light_pose": "5e060967adfd969d1eac771be1fbed5a325da35fad17a2bd31bfd3ac32a03ae4"
+  },
+  "sounds": "1e85d4704f442507d3309da58a665879032e7f982a77bc618be0c6ea359800c7",
+  "unlocalizers": {
+    "unlocalize_bas_laser_control_saved_lasers": "1468e83c7579cf4f9eb4223ff0608f80b8750cabd50c98b85fb55a9aa0895200",
+    "unlocalizer_owc_laser_controls": "b8d57bc40631621bb54ffe5d3bc54a3030b202289d0526ee3e8c3887e90b62be"
+  },
+  "scopes": {
+    "z_3dss_utlf_laser": "bd92ddcb549d967313c0128614bf5257f2d4403f0dd07179dfcaedf37420bcd8"
+  },
+  "utlf": {
+    "utlf_core": "23cbd5da45e57c6e3c6e8473041e4e648add84b469d9b15efb7e52fa35f232ee",
+    "utlf_light_pose": "93a14ceb88db37b588eb635120332dd7e00bae61e66b8a53b3aabf6e35a846b2",
+    "utlf_input": "7591d65f060645f5e81f9bdcf996217a247c50c0387bd169bb630619c68e5e5e",
+    "utlf_battery": "73d73d56db21118dda2dec290355cd44bafad24b6b810f7ca98061133149ce11",
+    "utlf_items": "ec3a1aecae70fde1bd66319da195ff0b7ed6b8a2f8034698c62ba10d4d05c9f3"
+  }
+}

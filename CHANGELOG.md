@@ -1,3 +1,8 @@
+# December 18, 2026 — Light 2.3.0-rc.1 source preview
+
+- Added [a local installer builder](source/light-2.3.0-rc.1/README.md) for One Key Light and Unified Player Light Controls. Choose Classic, 3DSS 5.06 or GOAT Beta 3.1 in a single menu per mod.
+- Preserves laser power across attachment changes and reduces repeated capability checks. Gameplay acceptance is pending. Stable downloads are unchanged.
+
 # November 2, 2026 — Light 2.2.3
 
 - Owner accepted headlamp timing repair and optional Scripted Lasers integration.
