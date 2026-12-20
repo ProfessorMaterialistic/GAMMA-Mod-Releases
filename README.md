@@ -8,7 +8,9 @@ Player light controls and community projects for **S.T.A.L.K.E.R. Anomaly / GAMM
 
 Light 2.2.3 fixes early headlamp switching in the ALAO/FDDA stack and integrates optional Scripted Lasers with Borksy Laser Settings. The owner accepted the installed configuration. Matched downloads and portable corresponding source are available.
 
-> **[Light 2.3.0-rc.1 source preview](source/light-2.3.0-rc.1/README.md)** adds a local installer choice for GOAT Beta 3.1 and 3DSS 5.06. Gameplay checks are pending. The stable downloads below remain at 2.2.3.
+> **[Light 2.3.0-rc.2 prerelease](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/releases/tag/light-v2.3.0-rc.2)** · [One Key Light installer](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/releases/download/light-v2.3.0-rc.2/One-Key-Light-v2.3.0-rc.2.7z) · [Unified installer](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/releases/download/light-v2.3.0-rc.2/Unified-Player-Light-Controls-v2.3.0-rc.2.7z)
+>
+> RC2 fixes holds released during pause and linked headlamp switching. The Quick Menu can identify gun and optic lasers. Install either mod or both with matching options. See the [requirements and setup](source/light-2.3.0-rc.2/CANDIDATE.md) and [source](source/light-2.3.0-rc.2/README.md). Stable downloads remain at 2.2.3.
 
 ## One Key Light 2.2.3
 

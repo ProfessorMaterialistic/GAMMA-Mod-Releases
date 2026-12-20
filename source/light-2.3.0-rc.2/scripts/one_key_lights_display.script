@@ -1,0 +1,62 @@
+function bridge(id)
+    local tactical=light_compat.module("light_tactical")
+    if tactical and tactical.known(id) then return end
+    local api=light_compat.module("unified_lights")
+    if api then return api,id end
+end
+function select(id,value)
+    local api=bridge(id)
+    if api then return api.set_mode(id,value) end
+    return one_key_lights_standalone.select(id,value)
+end
+function cycle(id,direction)
+    local api=bridge(id)
+    if api then return api.cycle_mode(id,direction) end
+    return one_key_lights_standalone.toggle(id)
+end
+function toggle(id)
+    local api=bridge(id);if api then return api.manual_toggle(id) end
+end
+function toggle_current(id)
+    local api=bridge(id);if api then return api.restore_toggle(id) end
+    return cycle(id)
+end
+function battery(id) local api=bridge(id);return api and api.get_battery(id) or light_backends.battery(id) end
+function state(id)
+    local tactical=light_compat.module("light_tactical")
+    if tactical and tactical.known(id) then
+        local available=tactical.available(id)
+        local on=tactical.current()==id
+        return {available=available,installed=available,equipped=available,locked=not available,
+            value=on and 1 or 0,intent=on and 1 or 0,emitting=on,supports_auto=false}
+    end
+    local api=bridge(id)
+    local s=api and api.get_state(id) or {installed=light_backends.installed(id),equipped=light_backends.equipped(id),can_emit=light_backends.can_emit(id),
+        intent=one_key_lights_standalone.mode(id),emitting=light_backends.emitting(id),supports_auto=false,battery=light_backends.battery(id),route=id,linked=false}
+    s.available=s.installed;s.locked=not s.equipped;s.value=s.intent
+    if id=="laser" and s.emitting and not s.source and light_backends.laser_source then
+        s.source=light_backends.laser_source()
+    end
+    s.percent=type(s.battery)=="number" and math.floor(math.max(0,math.min(1,s.battery))*100+0.5) or nil
+    return s
+end
+function route_text(s,show_locks)
+    if s.emitting and s.source=="optic" then return "OPTIC LIT" end
+    if s.emitting and s.source=="weapon" then return "GUN LIT" end
+    if not s.emitting and show_locks then
+        if s.locked then return "MISSING" end
+        if type(s.battery)=="number" and s.battery<=0 then return "EMPTY" end
+        if s.intent==1 and s.can_emit==false then
+            local ir=s.route=="utlf_ir" or s.route=="headlamp_ir"
+            return ir and not light_backends.nv() and "IR BLOCK" or "BLOCKED"
+        end
+    end
+    local link=s.linked and "LINK "..one_key_lights_icons.route_label(s.route).." " or ""
+    return link..(s.emitting and "LIT" or "DARK")
+end
+function indicator(value,style)
+    if style==2 then return value==2 and "OO" or value==1 and "O" or "" end
+    if style==3 then return value==2 and "XX" or value==1 and "X" or "" end
+    if style==4 then return "" end
+    return ({[0]="[OFF]",[1]="[ON]",[2]="[AUTO]"})[value] or "[OFF]"
+end
