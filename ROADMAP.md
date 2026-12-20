@@ -2,7 +2,9 @@
 
 [Home](README.md) · [Showcase](docs/LIGHT-SHOWCASE-CHECKLIST.md) · [Release workflow](docs/RELEASE-WORKFLOW.md)
 
-Light status updated 2026-10-10: both 2.1.0 Releases are live, with downloaded assets verified. Discord posting remains pending.
+**December 19, 2026** · [Light 2.3.0 stable](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/releases/tag/light-v2.3.0) includes both MO2 installers and the matching source. Gameplay checks for other equipment and standalone setups remain open.
+
+## Earlier Light milestones
 
 ```mermaid
 flowchart TD

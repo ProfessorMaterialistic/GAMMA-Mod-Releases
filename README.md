@@ -6,25 +6,29 @@
 
 Player light controls and community projects for **S.T.A.L.K.E.R. Anomaly / GAMMA**.
 
-Light 2.2.3 fixes early headlamp switching in the ALAO/FDDA stack and integrates optional Scripted Lasers with Borksy Laser Settings. The owner accepted the installed configuration. Matched downloads and portable corresponding source are available.
+## Light 2.3.0 · Stable
 
-> **[Light 2.3.0-rc.2 prerelease](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/releases/tag/light-v2.3.0-rc.2)** · [One Key Light installer](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/releases/download/light-v2.3.0-rc.2/One-Key-Light-v2.3.0-rc.2.7z) · [Unified installer](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/releases/download/light-v2.3.0-rc.2/Unified-Player-Light-Controls-v2.3.0-rc.2.7z)
->
-> RC2 fixes holds released during pause and linked headlamp switching. The Quick Menu can identify gun and optic lasers. Install either mod or both with matching options. See the [requirements and setup](source/light-2.3.0-rc.2/CANDIDATE.md) and [source](source/light-2.3.0-rc.2/README.md). Stable downloads remain at 2.2.3.
+[One Key Light 7z](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/releases/download/light-v2.3.0/One-Key-Light-v2.3.0.7z) · [Unified Player Light Controls 7z](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/releases/download/light-v2.3.0/Unified-Player-Light-Controls-v2.3.0.7z) · [Release notes, source and checksums](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/releases/tag/light-v2.3.0)
 
-## One Key Light 2.2.3
+Pick **One Key** for gestures and the Quick Menu, **Unified** for automatic modes and NVG linking, or use both. Choose the same headlamp, laser setup and IR options in both installers.
 
-Control your installed lights with one key: **Tap, Double Tap, Hold, Momentary Hold**, or the **Quick Light Menu**. Works independently; add Unified for advanced modes and NVG linking.
+2.3.0 adds 3DSS 5.06 and GOAT Beta 3.1 support, separate gun and optic laser indicators, and optional Soy GFY alignment for Immersive Bodycam. It fixes holds released during pause and a delayed headlamp switch that could bring white light back after switching to IR.
+
+[Choose your setup](mods/One-Key-Light/COMPATIBILITY.md) · [Install or roll back](mods/One-Key-Light/INSTALL.md) · [Rebuild from source](source/light-2.3.0/README.md)
+
+## One Key Light 2.3.0
+
+Control your installed lights with one key using **Tap, Double Tap, Hold, Momentary Hold**, or the **Quick Light Menu**. Works independently. Add Unified for advanced modes and NVG linking.
 
 - Configurable gestures, menu themes and readable device states.
 - Normal/IR headlamp support, weapon lights and optional laser integration.
 - Explicit vanilla Torch binding clear/restore.
 
-**Released:** [Version 2.2.3](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/releases/tag/one-key-light-v2.2.3).
+[Download One Key Light 2.3.0](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/releases/download/light-v2.3.0/One-Key-Light-v2.3.0.7z)
 
 [Download](mods/One-Key-Light/README.md#download) · [Install](mods/One-Key-Light/INSTALL.md) · [Requirements](mods/One-Key-Light/COMPATIBILITY.md) · [Features](mods/One-Key-Light/FEATURES.md) · [Changelog](mods/One-Key-Light/CHANGELOG.md)
 
-## Unified Player Light Controls 2.2.3
+## Unified Player Light Controls 2.3.0
 
 Keep light modes and tuning consistent across native controls and supported device dialogs. Link visible/IR channels to NVG state, with AUTO for supported weapon lights and lasers.
 
@@ -32,7 +36,7 @@ Keep light modes and tuning consistent across native controls and supported devi
 - Separate or NVG Linked weapon/headlamp routes.
 - Works alone or with One Key's gestures and menu.
 
-**Released:** [Version 2.2.3](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/releases/tag/unified-player-light-controls-v2.2.3).
+[Download Unified Player Light Controls 2.3.0](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/releases/download/light-v2.3.0/Unified-Player-Light-Controls-v2.3.0.7z)
 
 [Download](mods/Unified-Player-Light-Controls/README.md#download) · [Install](mods/Unified-Player-Light-Controls/INSTALL.md) · [Requirements](mods/Unified-Player-Light-Controls/COMPATIBILITY.md) · [Features](mods/Unified-Player-Light-Controls/FEATURES.md) · [Changelog](mods/Unified-Player-Light-Controls/CHANGELOG.md)
 

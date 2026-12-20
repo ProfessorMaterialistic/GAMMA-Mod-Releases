@@ -53,3 +53,7 @@ models, textures, sounds and animation assets are not newly bundled. The Borksy
 facade remains within the existing derivative permission. Preferred modules and
 the new narrow generator are included in source/light-2.2.3 with reproducible
 retained inputs. No engine or private machine data is included.
+
+## December 19, 2026 — Light 2.3.0
+
+The 2.3.0 release retains the previously cleared RC2 integrations. Permission was confirmed for distribution of the same GOAT Beta 3.1, 3DSS 5.06 and Soy GFY Bodycam adaptations. The upstream packages and unrelated assets retain their original terms. The [component notices](../mods/One-Key-Light/LICENSE-NOTICES.md), [credits](../mods/One-Key-Light/CREDITS.md) and [source guide](../source/light-2.3.0/README.md) describe the scope. The stable promotion changes version strings only in gameplay files. Installer documentation and metadata have also been updated.

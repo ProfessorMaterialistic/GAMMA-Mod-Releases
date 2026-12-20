@@ -1,72 +1,23 @@
-# Compatibility and dependencies — 2.2.3
+# Light 2.3.0 requirements
 
-The owner accepted the matched 2.2.3-rc.1 pair with Scripted Lasers 0.2,
-Laser Settings 2.7, ALAO Refreshed Pass 2026.10.30, installed FDDA and Bodycam
-LAM2 in the existing GAMMA setup on November 2, 2026. Stable gameplay source is
-identical apart from display labels. This is general acceptance of that installed
-configuration, not individual certification of every weapon or FOMOD choice.
-The configured engine is the owner's existing DX12 build; no engine is supplied
-or asserted as a universal requirement. Historical engine records below describe
-earlier tests. Soy Adjustable 1.0, UTLF 1.0.2 + Soy UTLF IR 1.03, and Soy IR
-Headlamps 1.3.0 remain the selected integrations. Install dependencies separately.
+Both mods need Anomaly / GAMMA with matching engine gamedata, MCM, and GAMMA 3D PDA and Headlamp Animations. Each Light mod can run independently. Install the required addons and assets separately. Weapon lights also need supported weapon registrations and an engine that supports scripted attachment lights.
 
-OFF/ON/AUTO, NVG routing, battery and equipment gates remain unchanged. Missing
-IR equipment fails dark. There is no supported IR-laser implementation. No custom
-engine binary is supplied. Exact magnifier variants, clone attachment/battery
-transfer and every possible mod-stack interaction are not universally certified.
-Existing later compatibility patches keep their order.
-
-## Historical 2.1.0 engine baseline
-
-The October 10 owner retest passed all ten Light cases on the deployed candidate:
-weapon flashlight ON/AUTO, laser ON/AUTO, simultaneous output, full-auto comparison,
-switch/reload, One Key/Unified controls, NVG/IR, headlamp/battery behavior.
-The post-deployment session log records **MT-TEST 2026.08.04 / xrCore 10100**
-(compiled October 3, 2026), **AnomalyDX11AVX.exe**, in the owner's Bodycam/MT
-environment. This is a specific modified engine environment, not certification
-of every executable carrying the same version strings. Matching engine gamedata
-and an AVX-capable CPU are required. No engine binaries are included.
-
-Historical 2.0 acceptance used MT-TEST 2026.09.07 / xrCore 10074. That is a separate
-historical record, not a second 2.1 retest. Other engine builds, non-AVX variants,
-base Anomaly and other modpacks are unverified. No universal minimum API is asserted.
-
-## Dependency classification
-
-| Component | Classification / tested version |
+| Choose your setup | Install separately |
 | --- | --- |
-| Anomaly/GAMMA and matching engine gamedata | REQUIRED host; no independent numbered host pin established |
-| Mod Configuration Menu (MCM) | REQUIRED; installed native/CMC MCM inspected, no independent numbered pin asserted |
-| GAMMA 3D PDA and Headlamp Animations | REQUIRED presentation support |
-| UTLF 1.0.2 and supported weapon/attachment registration | OPTIONAL INTEGRATION, required for weapon flashlight features |
-| Soy Adjustable Headlamps 1.0 | OPTIONAL INTEGRATION for adjustable normal headlamp |
-| Soy UTLF IR Mode 1.03 | OPTIONAL INTEGRATION for IR weapon lights; needs UTLF and suitable NVGs |
-| Soy IR Headlamps 1.3.0 plus installed NVG illuminator | OPTIONAL INTEGRATION for IR headlamp |
-| Borksy Laser Settings 2.7, BaS-compatible laser support and laser-capable weapon | OPTIONAL INTEGRATION for laser controls |
-| MGI/MGUI 0.3.4 | OPTIONAL INTEGRATION for GUI launchers; core works without it |
-| Native/G2X presets | OPTIONAL INTEGRATION; assets installed separately |
-| Matching companion 2.2.3 | OPTIONAL INTEGRATION; no third mandatory core |
-| Python, Lupa Lua 5.1, Pillow, 7-Zip | DEVELOPMENT ONLY; never runtime requirements |
+| Classic - No Laser Settings integration | UTLF 1.0.2 for weapon lights. Use without GOAT or the 3DSS rail adapter. |
+| Classic - Laser Settings 2.7 installed | The Classic setup plus Borksy Laser Settings 2.7 with compatible BaS laser support. |
+| 3DSS 5.06 without GOAT | 3D Shader Scopes for GAMMA 5.06, UTLF 1.0.3 and Laser Settings 2.7. |
+| GOAT Beta 3.1 + 3DSS 5.06 | All three rail dependencies above plus GAMMA Overhaul for Attachable Tacticoolness Beta 3.1 and its requirements. |
 
-Laser Settings lists BaS as a prerequisite; use GAMMA’s installed compatible
-BaS/laser support. No independently numbered BaS pin is established.
+[Dependency sources and downloads](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/blob/light-v2.3.0/docs/DEPENDENCIES.md)
 
-The inspected setup also enables UTLF Built-In Weapon Support v2 and GAMMA Weapons
-1.0.0-beta.2; the reproduced weapon is Viper 2. This does not certify all weapons.
-Selected retest integration: Soy Adjustable, UTLF IR, IR Headlamp/illuminator and
-Laser Settings. Alternative backends and absent integrations pass local mocks;
-separate gameplay acceptance of every installer combination is not claimed.
+## Other options
 
-MO2 order and conflict handling: see [INSTALL.md](INSTALL.md).
-Dependency downloads: [official source index](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/blob/main/docs/DEPENDENCIES.md).
+- Choose **Native / G2X** for the engine headlamp. Install any G2X presets separately. Choose **Soy Adjustable Headlamps 1.0** only with the matching addon.
+- Choose **Soy Adjustable Headlamps 1.0 with Immersive Bodycam** only with Soy Adjustable 1.0, GFY and its applicable GAMMA patches, the Immersive Bodycam setup, and **Soy's Adjustable Headlamps - GFY Patch** installed with its Immersive Bodycam option. The alignment was selected with Immersive Bodycam 2.1.1. Let Light provide the merged `adjustable_flashlight.script`. These extra dependencies apply only to this choice.
+- Enable the IR weapon-light patch only with Soy UTLF IR Mode 1.03, the matching UTLF version and compatible NVGs.
+- Enable the IR headlamp patch only with Soy IR Headlamps 1.3.0 and its illuminator module.
+- Scripted Lasers 0.2 is optional. For its attachments, select a Laser Settings route. Leave its positioning controls and Debug off during regular play. The Light overrides should provide both `zzz_bas_laser_control.script` and `ver_laser_control_monkey_patch.script`.
+- No IR-laser feature, custom engine, full camera addon or weapon-pack fixes are included. Other attachment packs, rangefinder overlays, engine builds and custom overrides may require additional compatibility checks.
 
-## Scripted Lasers scope
-
-Inspected upstream: [0.2 commit](https://github.com/Verdatim25/Scripted-Lasers/tree/f86afec535c3868af7c89e2a37f7b4c838b36419). Light reads upstream's per-instance
-attachment state and supplies its small toggle shim; upstream owns attachment
-items, models and saves. Borksy owns beam/dot settings and shader output.
-Light must win both laser-control scripts in MO2. No upstream assets are bundled.
-Keep upstream debug/positioning keybinds off in normal play. No IR-laser feature
-is added. Rangefinder HUD and dependency removal/migration are unverified.
-Use a pre-addon save for Scripted Lasers rollback. Native/G2X and standalone
-paths have local regression coverage without a new per-combination gameplay claim.
+[Installation](INSTALL.md) · [Authors and source links](CREDITS.md)

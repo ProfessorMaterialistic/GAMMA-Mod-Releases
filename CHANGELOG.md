@@ -1,9 +1,15 @@
+# December 19, 2026 — Light 2.3.0 stable
+
+- [One Key Light and Unified Player Light Controls](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/releases/tag/light-v2.3.0) support Classic, 3DSS 5.06 and GOAT Beta 3.1, with optional Soy GFY Immersive Bodycam alignment.
+- One Key clears interrupted holds and reports blocked actions and active gun or optic lasers. Unified prevents late white-light activation after a linked switch to IR.
+- Upgrading from RC2 changes installer information and version labels. Controls, game logic, FOMOD choices and saved settings stay the same. [Setup and gameplay scope](source/light-2.3.0/INSTALL.md)
+
 # December 19, 2026 — Light 2.3.0-rc.2 prerelease
 
 - [One Key Light and Unified installers](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/releases/tag/light-v2.3.0-rc.2) support Classic, 3DSS 5.06 or GOAT Beta 3.1. Choose the optional Soy GFY alignment for Immersive Bodycam.
 - One Key clears pending holds on release during pause, explains blocked actions and distinguishes gun and optic lasers in the Quick Menu.
 - Unified prevents delayed headlamp animations from restoring white light after a linked switch to infrared.
-- The owner confirmed both mods together on one custom setup. Other combinations still need gameplay checks. Stable downloads remain at 2.2.3.
+- The owner confirmed both mods together on one custom setup. Other combinations still need gameplay checks. The earlier stable pair was 2.2.3.
 
 # December 18, 2026 — Light 2.3.0-rc.1 source preview
 

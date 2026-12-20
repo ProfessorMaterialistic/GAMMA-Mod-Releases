@@ -4,8 +4,8 @@
 
 | Mod | Public status | Version | Download | Documentation |
 | --- | --- | --- | --- | --- |
-| One Key Light | Released; owner-tested configuration | 2.2.3 | [GitHub Release](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/releases/tag/one-key-light-v2.2.3) | [Docs](../mods/One-Key-Light/README.md) |
-| Unified Player Light Controls | Released; owner-tested configuration | 2.2.3 | [GitHub Release](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/releases/tag/unified-player-light-controls-v2.2.3) | [Docs](../mods/Unified-Player-Light-Controls/README.md) |
+| One Key Light | Stable | 2.3.0 | [MO2 installer](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/releases/download/light-v2.3.0/One-Key-Light-v2.3.0.7z) | [Docs](../mods/One-Key-Light/README.md) |
+| Unified Player Light Controls | Stable | 2.3.0 | [MO2 installer](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/releases/download/light-v2.3.0/Unified-Player-Light-Controls-v2.3.0.7z) | [Docs](../mods/Unified-Player-Light-Controls/README.md) |
 | Auto NVG Stow for Wearable Devices | Released; owner general success on known deployed setup; other rows/variants not individually confirmed | 0.1.2 | [GitHub Release](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/releases/tag/auto-nvg-stow-v0.1.2) | [Docs](../mods/Auto-NVG-Stow/README.md) |
 | HUD Readability | Owner confirms AURA stamina rendering; other coverage scoped | 0.2.1 | No archive published | [Docs](../mods/HUD-Readability/README.md) |
 | SOTA Wearable Slots | Owner confirms appearance/general operation; edge cases unconfirmed | 0.1.0 | No archive published | [Docs](../mods/SOTA-Wearable-Slots/README.md) |
@@ -14,6 +14,6 @@
 | Grenades Expanded | In development | No public version | None | [Status](../mods/Grenades-Expanded/README.md) |
 | GEKF | Future / not implemented on maintained base | No public version | None | [Roadmap](../ROADMAP.md) |
 
-Both Light 2.1.0 Releases passed source, archive and redistribution gates. Downloaded assets match the published SHA-256 values. Source, modification information, credits and required notices are available. [Component review](LIGHT-REDISTRIBUTION-REVIEW.md).
+The earlier Light 2.1.0 releases passed source, archive and redistribution gates. Downloaded assets match the published SHA-256 values. Source, modification information, credits and required notices are available. [Component review](LIGHT-REDISTRIBUTION-REVIEW.md).
 
-Light 2.2.3 adds owner-tested headlamp timing and optional Scripted Lasers compatibility. Broader weapon/uninstall limits remain documented. Earlier releases remain available.
+[Light 2.3.0](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/releases/tag/light-v2.3.0) adds GOAT and 3DSS support. Both mods share one release page. Match installer options when using both. The release notes describe the paired gameplay check and limits.

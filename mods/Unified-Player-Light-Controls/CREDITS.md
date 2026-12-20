@@ -1,5 +1,9 @@
-# Unified Player Light Controls 2.1.1 credits
+# Unified Player Light Controls 2.3.0 credits
 
+- **Soy and the GFY compatibility patch contributors** for the Immersive Bodycam alignment in Soy's Adjustable Headlamps - GFY Patch. Thanks to the GFY and Immersive Bodycam teams for the host integrations.
+- **GAMMA Overhaul for Attachable Tacticoolness team and OWC contributors** for GOAT Beta 3.1 laser selection, rail accessories, battery transfer and its UTLF integration.
+- **AndTheHeroIs, Redotix99, Party_50 and the 3DSS contributors** for [3D Shader Scopes for GAMMA 5.06](https://www.moddb.com/downloads/3d-shader-scopes-for-gamma). The project also credits LEWD Crew, NLTP_ASHES, Meowie, Godist1, MrzPizza and Maid.
+- **MichaelHochriegl and UTLF contributors** for [UTLF 1.0.3](https://github.com/MichaelHochriegl/Stalker.Anomaly.Universal.Tactical.Light.Framework/tree/v1.0.3) on the rail variants. [GPL-3.0 text](https://github.com/MichaelHochriegl/Stalker.Anomaly.Universal.Tactical.Light.Framework/blob/v1.0.3/LICENSE).
 - **Bling / ProfessorMaterialistic:** authored Light controls, shared compatibility, Native adapter, original geometric radial textures and 26-cell semantic artwork.
 - **MichaelHochriegl / UTLF:** modified upstream scripts. [Project](https://github.com/MichaelHochriegl/Stalker.Anomaly.Universal.Tactical.Light.Framework), [v1.0.2 GPL-3.0 text](https://github.com/MichaelHochriegl/Stalker.Anomaly.Universal.Tactical.Light.Framework/blob/v1.0.2/LICENSE). Preserve its original Kmack, Verdatim, AndTheHeroIs, Priler and Grok attribution chain.
 - **GAMMA / Grok and original component contributors:** 3D PDA and headlamp animation source. [GAMMA source and credits](https://github.com/Grokitach/Stalker_GAMMA).

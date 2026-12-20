@@ -1,47 +1,19 @@
-# Light controls 2.2.3
+# Unified Player Light Controls 2.3.0
 
-Fixes the headlamp switching on immediately before its animation reached the
-switch event in the inspected ALAO + FDDA stack. White/IR output and feedback now
-follow FDDA's existing event; motion and timing remain owned by FDDA.
+December 19, 2026 · Stable
 
-Adds optional Scripted Lasers compatibility with Borksy Laser Settings 2.7.
-Light recognizes an attached laser on the current weapon instance, keeps model
-ON/OFF animation aligned with output, and retains AUTO/ADS and momentary controls.
-Borksy continues to own beam/dot brightness, color and width. Existing native
-lasers, sprint controls, NVG linking, sounds and saved preferences are retained.
-No shader or engine change, IR-laser feature, or new keybind is introduced.
+Unified checks the active NVG link as a headlamp animation finishes. A delayed switch can no longer restore white light after switching to IR. Unified also reports the active GOAT laser source to One Key.
 
-The owner confirmed the installed matched 2.2.3-rc.1 pair with Scripted Lasers 0.2
-works correctly on November 2, 2026. Status: TESTED for that configuration.
-Stable gameplay source is unchanged apart from display versions. 156 retained
-and 16 targeted Lua 5.1/LuaJIT checks passed; this is not a claim that every gun,
-installer combination or dependency-uninstall path was individually played.
+Choose Classic, 3DSS 5.06 or GOAT Beta 3.1 with 3DSS 5.06. Keep your existing controls and MCM settings. Use the [same options](COMPATIBILITY.md) in both mods when installing the pair.
 
-## Install and order
+### Upgrading from RC2
 
-Save and close GAMMA/MO2. Keep the previous Light pair and a pre-addon save.
-Install as separate mods; when using both Light mods, update both to 2.2.3 and
-keep matching FOMOD backend/integration choices. Select only installed integrations.
-No Light settings reset or new game is required for the Light update.
+Version labels now agree in MO2, MCM and the applicable MGI pages. The installer choices, game logic and saved settings stay the same. Both installers are available on the [stable release page](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/releases/tag/light-v2.3.0).
 
-Scripted Lasers is optional and installed separately: [Verdatim's inspected 0.2
-source](https://github.com/Verdatim25/Scripted-Lasers/tree/f86afec535c3868af7c89e2a37f7b4c838b36419). Select Laser Settings integration in Light for this combination.
-In MO2's left pane, Light's laser overrides must win over Scripted Lasers and
-Borksy Laser Settings. Keep existing later compatibility patches in their
-established order and check the winning files. Light must provide
-`zzz_bas_laser_control.script` and `ver_laser_control_monkey_patch.script`.
-ALAO may retain its `actor_effects.script`; the new adapter uses installed FDDA.
-No complete Scripted Lasers package, attachment models or textures are bundled.
+## What was checked
 
-## Quick check and rollback
+The full installer offers 48 combinations per mod, including 16 with the optional Immersive Bodycam headlamp alignment.
 
-Check White/IR headlamp switch timing and sounds, then an attached laser's ON/OFF,
-AUTO/ADS, momentary release and detach behavior. Keep upstream Debug and Enable
-Keybinds disabled for normal play to avoid its positioning controls.
+The author confirmed gestures, linking, headlamp operation, gun and optic lasers, white and IR switching, and weapon return after grenades in game with both RC2 mods on one custom setup. That setup used the GOAT and Immersive Bodycam options, both IR patches, and separate weapon, trade, texture and grenade patches. Those separate patches are outside this package. Gameplay on the packaged alternatives and standalone combinations remains unverified.
 
-For Light rollback, close GAMMA/MO2, disable both new entries and re-enable the
-previous matched pair. Removing Scripted Lasers is a separate save concern:
-its cleanup/migration is unverified, so restore a pre-addon save when rolling it
-back. Preserve newer saves separately; merely disabling it is not verified repair.
-The newer rangefinder HUD and every supported weapon variant are outside this
-acceptance claim. Full [requirements and installation](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/tree/main/mods).
+[Install and roll back](INSTALL.md) · [Changes](CHANGELOG.md) · [Authors and credits](CREDITS.md)

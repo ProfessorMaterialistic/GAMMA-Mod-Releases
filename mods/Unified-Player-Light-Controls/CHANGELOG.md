@@ -1,3 +1,19 @@
+# Unified Player Light Controls changelog
+
+## 2.3.0 · December 19, 2026
+
+Unified checks the active NVG link as a headlamp animation finishes. A delayed switch can no longer restore white light after switching to IR. Unified also reports the active GOAT laser source to One Key.
+
+The stable promotion updates the version labels in MO2, MCM and supported MGI pages. RC2 gameplay and bindings are unchanged.
+
+Both installers add the optional Soy GFY Immersive Bodycam alignment alongside Classic and rail integrations. GOAT can use one gun or optic beam at a time. A weapon with an integrated light keeps that light when a rail becomes available.
+
+[Source changes](MODIFICATIONS.md)
+
+## Previous releases
+
+The instructions below describe older versions. Use the [2.3.0 install guide](INSTALL.md) for current options.
+
 # Light controls 2.2.3
 
 Fixes the headlamp switching on immediately before its animation reached the

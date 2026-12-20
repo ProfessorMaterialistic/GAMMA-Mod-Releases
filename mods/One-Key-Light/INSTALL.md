@@ -1,47 +1,25 @@
-# Light controls 2.2.3
+# Install, update or remove Light 2.3.0
 
-Fixes the headlamp switching on immediately before its animation reached the
-switch event in the inspected ALAO + FDDA stack. White/IR output and feedback now
-follow FDDA's existing event; motion and timing remain owned by FDDA.
+1. Save and close the game. Keep the previous mods and a backup save. Confirm the [required host files](COMPATIBILITY.md) are installed.
+2. In MO2, install the 7z archive as a new mod. Leave older versions disabled for rollback. Disable older Light compatibility overrides that duplicate the selected laser bridge.
+3. Select your headlamp, laser setup and IR options. If using both Light mods, update both and choose identical options. Enable the new entries and disable all older versions.
+4. Let the new Light mods win shared script conflicts over the selected dependencies. Either order works for the matched pair. For the Immersive Bodycam choice, let Light win over the GFY headlamp patch and disable obsolete standalone Light camera overrides. Keep any separately required animation patches in their intended positions. Verify their individual file conflicts after updating.
+5. Check the MCM pages and your existing bindings before playing. Keep a pre-update save until you finish the checks below.
 
-Adds optional Scripted Lasers compatibility with Borksy Laser Settings 2.7.
-Light recognizes an attached laser on the current weapon instance, keeps model
-ON/OFF animation aligned with output, and retains AUTO/ADS and momentary controls.
-Borksy continues to own beam/dot brightness, color and width. Existing native
-lasers, sprint controls, NVG linking, sounds and saved preferences are retained.
-No shader or engine change, IR-laser feature, or new keybind is introduced.
+The Light update needs no new game or settings reset. Install dependencies first, including supported weapon registrations after UTLF. In the MO2 left pane, let the chosen Light integrations win. Check later compatibility overrides individually. Avoid a competing No Laser While ADS controller.
 
-The owner confirmed the installed matched 2.2.3-rc.1 pair with Scripted Lasers 0.2
-works correctly on November 2, 2026. Status: TESTED for that configuration.
-Stable gameplay source is unchanged apart from display versions. 156 retained
-and 16 targeted Lua 5.1/LuaJIT checks passed; this is not a claim that every gun,
-installer combination or dependency-uninstall path was individually played.
+## Quick check
 
-## Install and order
+Try a tap, a double tap and a hold if you use One Key. Release a hold while paused and resume. With Unified, switch NVGs during a headlamp animation. Check that the old beam stays off. With GOAT, switch from gun to optic and detach the optic. Check holstering, reloading, battery changes and a save/load cycle.
 
-Save and close GAMMA/MO2. Keep the previous Light pair and a pre-addon save.
-Install as separate mods; when using both Light mods, update both to 2.2.3 and
-keep matching FOMOD backend/integration choices. Select only installed integrations.
-No Light settings reset or new game is required for the Light update.
+## If something looks wrong
 
-Scripted Lasers is optional and installed separately: [Verdatim's inspected 0.2
-source](https://github.com/Verdatim25/Scripted-Lasers/tree/f86afec535c3868af7c89e2a37f7b4c838b36419). Select Laser Settings integration in Light for this combination.
-In MO2's left pane, Light's laser overrides must win over Scripted Lasers and
-Borksy Laser Settings. Keep existing later compatibility patches in their
-established order and check the winning files. Light must provide
-`zzz_bas_laser_control.script` and `ver_laser_control_monkey_patch.script`.
-ALAO may retain its `actor_effects.script`; the new adapter uses installed FDDA.
-No complete Scripted Lasers package, attachment models or textures are bundled.
+- **No beam** — Check power, the active weapon, attachment support and the selected laser source. Try ON to rule out an AUTO aiming restriction. An unavailable linked IR light stays dark.
+- **Wrong beam or alignment** — Recheck the setup in both installers. Verify that the Light scripts win over their host files. Remove duplicate laser bridges from the active order. Keep separate animation fixes that your setup needs. If ALAO supplies `actor_effects.script`, verify headlamp timing before replacing it.
+- **One key toggles twice** — Check for a duplicate Anomaly Torch binding. Clear it in One Key if needed. Restore the engine binding before removing One Key if you previously cleared it.
 
-## Quick check and rollback
+For a bug report, include the Light versions, FOMOD choices, weapon, optic, NVG state and steps to reproduce. Remove usernames, private paths and save data. [Report a problem](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/issues)
 
-Check White/IR headlamp switch timing and sounds, then an attached laser's ON/OFF,
-AUTO/ADS, momentary release and detach behavior. Keep upstream Debug and Enable
-Keybinds disabled for normal play to avoid its positioning controls.
+## Remove or roll back
 
-For Light rollback, close GAMMA/MO2, disable both new entries and re-enable the
-previous matched pair. Removing Scripted Lasers is a separate save concern:
-its cleanup/migration is unverified, so restore a pre-addon save when rolling it
-back. Preserve newer saves separately; merely disabling it is not verified repair.
-The newer rangefinder HUD and every supported weapon variant are outside this
-acceptance claim. Full [requirements and installation](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/tree/main/mods).
+With the game closed, disable the new entries and restore the previous versions together with their compatible dependencies and overrides. Keep newer saves separately. Removing an external addon such as Scripted Lasers can affect saves. Use a pre-addon save if you roll it back.

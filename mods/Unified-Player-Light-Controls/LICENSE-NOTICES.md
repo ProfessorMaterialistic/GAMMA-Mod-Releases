@@ -1,4 +1,15 @@
-# License notices — Light 2.2.0
+# Light 2.3.0 license notices
+
+## 2.3.0 headlamp and rail integrations
+
+- The optional Soy Adjustable Headlamps and GFY Immersive Bodycam adaptation is included with permission for this integration. Soy Adjustable's [MIT notice](SOY-MIT.txt) is retained. The separate GFY and Immersive Bodycam projects retain their own terms.
+
+- MichaelHochriegl and the UTLF contributors provide UTLF 1.0.3 under GPL-3.0. The rail variants include readable UTLF scripts, including adaptations for GOAT. See [the included license](UTLF-GPL-3.0.txt).
+- The GOAT Beta 3.1 and 3D Shader Scopes for GAMMA 5.06 script integrations are included with permission. The 3DSS project lists its upstream package as proprietary. These integrations do not change the original addons' terms or grant rights over unrelated components.
+
+See [credits](CREDITS.md), [dated modifications](MODIFICATIONS.md) and [corresponding source](SOURCE-AVAILABILITY.md).
+
+## Retained Light component notices
 
 Original authors retain their copyrights. These packages contain original Light
 code/art and modified upstream components; their terms are scoped below.
