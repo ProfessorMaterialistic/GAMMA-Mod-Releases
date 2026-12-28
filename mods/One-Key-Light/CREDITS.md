@@ -1,4 +1,10 @@
-# One Key Light 2.3.0 credits
+# One Key Light 2.3.1 credits
+
+## December 27, 2026 · Light 2.3.1
+
+Bling / ProfessorMaterialistic added the presented-beam query to the existing GOAT integration. The IR headlamp uses the camera block from Soy’s IR Headlamps 1.3.1 Customizable Bodycam option. The 3DSS rail and weapon IR adapters retain their earlier source. Host versions and the origins of the integrated code are listed separately. The original authors retain their rights. Full addons, trader inventories and weapon packs are separate downloads.
+
+### Previous integration notes
 
 - **Soy and the GFY compatibility patch contributors** for the Immersive Bodycam alignment in Soy's Adjustable Headlamps - GFY Patch. Thanks to the GFY and Immersive Bodycam teams for the host integrations.
 - **GAMMA Overhaul for Attachable Tacticoolness team and OWC contributors** for GOAT Beta 3.1 laser selection, rail accessories, battery transfer and its UTLF integration.

@@ -1,5 +1,6 @@
-# December 27, 2026 — Light 2.3.1 compatibility build kit
+# December 27, 2026 — Light 2.3.1 compatibility update
 
+- Both [MO2 installers](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/releases/tag/light-v2.3.1) are available for direct installation. The build kit is optional.
 - [One Key and Unified](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/releases/tag/light-v2.3.1) now report the visible gun or optic laser to GOAT Beta 3.2 and use Soy’s updated visual camera alignment for the IR headlamp.
 - The [offline build](source/light-2.3.1/README.md) preserves the separate installers and existing settings. The previous downloads remain available for older hosts. Both controllers passed local checks. Gameplay feedback is still needed.
 

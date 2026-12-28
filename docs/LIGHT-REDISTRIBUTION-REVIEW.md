@@ -54,7 +54,9 @@ facade remains within the existing derivative permission. Preferred modules and
 the new narrow generator are included in source/light-2.2.3 with reproducible
 retained inputs. No engine or private machine data is included.
 
-## December 27, 2026 — Light 2.3.1 build kit
+## December 27, 2026 — Light 2.3.1
+
+Permission is confirmed for all integrated scripts in the two 2.3.1 installers, including the Soy IR Headlamps 1.3.1 Bodycam alignment and the GOAT integration. The original licenses and credits remain with the scripts. [Component notices](../mods/One-Key-Light/LICENSE-NOTICES.md) · [Source and changes](../mods/One-Key-Light/SOURCE-AVAILABILITY.md)
 
 The [Light build kit](../source/light-2.3.1/README.md) contains the original build scripts, instructions and GPL-3.0 text. It consumes the original 2.3.0 installer and the user’s own copy of Soy’s IR Headlamps 1.3.1 camera script locally. Neither external input nor the generated FOMODs are in the kit. Original credits and component licenses are preserved in the generated installers.
 

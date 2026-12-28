@@ -1,4 +1,10 @@
-# Light 2.3.0 license notices
+# Light 2.3.1 license notices
+
+## December 27, 2026 · Light 2.3.1
+
+Bling / ProfessorMaterialistic added the presented-beam query to the existing GOAT integration. The IR headlamp uses the camera block from Soy’s IR Headlamps 1.3.1 Customizable Bodycam option. The 3DSS rail and weapon IR adapters retain their earlier source. Host versions and the origins of the integrated code are listed separately. The original authors retain their rights. Full addons, trader inventories and weapon packs are separate downloads.
+
+The authors have granted permission to distribute these integrations with Light 2.3.1. The grant covers the integrated scripts. Each separate host retains its original terms.
 
 ## 2.3.0 headlamp and rail integrations
 

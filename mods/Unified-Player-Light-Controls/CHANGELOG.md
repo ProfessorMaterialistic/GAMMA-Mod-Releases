@@ -1,5 +1,9 @@
 # Unified Player Light Controls changelog
 
+## 2.3.1 · December 27, 2026
+
+GOAT Beta 3.2 can now read which laser is actually shining. A saved ON setting no longer counts as a visible beam when aiming or AUTO suppresses it. The IR headlamp uses the Bodycam visual camera pose when available and keeps the previous fallback otherwise.
+
 ## 2.3.0 · December 19, 2026
 
 Unified checks the active NVG link as a headlamp animation finishes. A delayed switch can no longer restore white light after switching to IR. Unified also reports the active GOAT laser source to One Key.

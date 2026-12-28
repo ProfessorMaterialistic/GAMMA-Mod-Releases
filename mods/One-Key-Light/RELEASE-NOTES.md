@@ -1,19 +1,9 @@
-# One Key Light 2.3.0
+# One Key Light 2.3.1
 
-December 19, 2026 · Stable
+GOAT Beta 3.2 can now read which laser is actually shining. A saved ON setting no longer counts as a visible beam when aiming or AUTO suppresses it. The IR headlamp uses the Bodycam visual camera pose when available and keeps the previous fallback otherwise.
 
-Releasing the key while paused clears a pending hold. A completed double tap leaves the Quick Menu ready for the next gesture. Optional notices explain blocked actions. The menu can identify a lit gun or optic laser with GOAT.
+Use 3DSS 5.07 with GOAT Beta 3.2, or choose the matching standalone 3DSS or Classic route. For the optional IR integrations, use Soy UTLF IR Mode 1.0.4 and Soy IR Headlamps 1.3.1 with the NVG illuminator. The camera integration targets the Customizable Bodycam variant. Keep 2.3.0 for the older GOAT 3.1 and 3DSS 5.06 setup.
 
-Choose Classic, 3DSS 5.06 or GOAT Beta 3.1 with 3DSS 5.06. Keep your existing controls and MCM settings. Use the [same options](COMPATIBILITY.md) in both mods when installing the pair.
+Locally validated. This version still needs in-game feedback on aiming, optic removal, PDA and grenade return, battery drain, IR alignment and save loading. Report the weapon, optic, light mode, host versions, installer choices and steps to reproduce.
 
-### Upgrading from RC2
-
-Version labels now agree in MO2, MCM and the applicable MGI pages. The installer choices, game logic and saved settings stay the same. Both installers are available on the [stable release page](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/releases/tag/light-v2.3.0).
-
-## What was checked
-
-The full installer offers 48 combinations per mod, including 16 with the optional Immersive Bodycam headlamp alignment.
-
-The author confirmed gestures, linking, headlamp operation, gun and optic lasers, white and IR switching, and weapon return after grenades in game with both RC2 mods on one custom setup. That setup used the GOAT and Immersive Bodycam options, both IR patches, and separate weapon, trade, texture and grenade patches. Those separate patches are outside this package. Gameplay on the packaged alternatives and standalone combinations remains unverified.
-
-[Install and roll back](INSTALL.md) · [Changes](CHANGELOG.md) · [Authors and credits](CREDITS.md)
+[Install or roll back](INSTALL.md)

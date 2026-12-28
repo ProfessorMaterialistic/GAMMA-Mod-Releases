@@ -1,5 +1,9 @@
 # One Key Light changelog
 
+## 2.3.1 · December 27, 2026
+
+GOAT Beta 3.2 can now read which laser is actually shining. A saved ON setting no longer counts as a visible beam when aiming or AUTO suppresses it. The IR headlamp uses the Bodycam visual camera pose when available and keeps the previous fallback otherwise.
+
 ## 2.3.0 · December 19, 2026
 
 Releasing the key while paused clears a pending hold. A completed double tap leaves the Quick Menu ready for the next gesture. Optional notices explain blocked actions. The menu can identify a lit gun or optic laser with GOAT.
