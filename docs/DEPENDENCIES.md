@@ -1,5 +1,7 @@
 # Light dependency sources
 
+For **Light 2.3.1**, see the [setup and build guide](../source/light-2.3.1/README.md). The new rail choices target 3DSS 5.07 and GOAT Beta 3.2. Optional IR hosts are Soy UTLF IR Mode 1.0.4 and IR Headlamps 1.3.1. The table below records the **2.3.0** baseline.
+
 [One Key requirements](../mods/One-Key-Light/COMPATIBILITY.md) · [Unified requirements](../mods/Unified-Player-Light-Controls/COMPATIBILITY.md)
 
 These are separately installed dependencies. The Light packages include modified compatibility scripts/UI, **not complete upstream packages, engine executables, weapon models, sounds or preset assets**. Dependency download permission does not clear redistribution of modified copies.

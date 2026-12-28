@@ -54,6 +54,10 @@ facade remains within the existing derivative permission. Preferred modules and
 the new narrow generator are included in source/light-2.2.3 with reproducible
 retained inputs. No engine or private machine data is included.
 
+## December 27, 2026 — Light 2.3.1 build kit
+
+The [Light build kit](../source/light-2.3.1/README.md) contains the original build scripts, instructions and GPL-3.0 text. It consumes the original 2.3.0 installer and the user’s own copy of Soy’s IR Headlamps 1.3.1 camera script locally. Neither external input nor the generated FOMODs are in the kit. Original credits and component licenses are preserved in the generated installers.
+
 ## December 19, 2026 — Light 2.3.0
 
 The 2.3.0 release retains the previously cleared RC2 integrations. Permission was confirmed for distribution of the same GOAT Beta 3.1, 3DSS 5.06 and Soy GFY Bodycam adaptations. The upstream packages and unrelated assets retain their original terms. The [component notices](../mods/One-Key-Light/LICENSE-NOTICES.md), [credits](../mods/One-Key-Light/CREDITS.md) and [source guide](../source/light-2.3.0/README.md) describe the scope. The stable promotion changes version strings only in gameplay files. Installer documentation and metadata have also been updated.

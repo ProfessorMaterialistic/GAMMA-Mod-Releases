@@ -1,3 +1,8 @@
+# December 27, 2026 — Light 2.3.1 compatibility build kit
+
+- [One Key and Unified](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/releases/tag/light-v2.3.1) now report the visible gun or optic laser to GOAT Beta 3.2 and use Soy’s updated visual camera alignment for the IR headlamp.
+- The [offline build](source/light-2.3.1/README.md) preserves the separate installers and existing settings. The previous downloads remain available for older hosts. Both controllers passed local checks. Gameplay feedback is still needed.
+
 # December 19, 2026 — Light 2.3.0 stable
 
 - [One Key Light and Unified Player Light Controls](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/releases/tag/light-v2.3.0) support Classic, 3DSS 5.06 and GOAT Beta 3.1, with optional Soy GFY Immersive Bodycam alignment.

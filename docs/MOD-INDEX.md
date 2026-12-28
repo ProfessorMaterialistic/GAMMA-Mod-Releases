@@ -1,5 +1,7 @@
 # Mod index
 
+For GOAT Beta 3.2 and 3DSS 5.07, use the [Light 2.3.1 build kit](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/releases/tag/light-v2.3.1) with the [new setup guide](../source/light-2.3.1/README.md). The direct installers in the table target the earlier versions.
+
 [Home](../README.md) · [Roadmap](../ROADMAP.md)
 
 | Mod | Public status | Version | Download | Documentation |

@@ -6,6 +6,10 @@
 
 Player light controls and community projects for **S.T.A.L.K.E.R. Anomaly / GAMMA**.
 
+## Light 2.3.1 · Compatibility update
+
+**[Light 2.3.1 build kit](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/releases/tag/light-v2.3.1)** targets GOAT Beta 3.2 and 3DSS 5.07. It takes an original 2.3.0 installer and Soy IR Headlamps 1.3.1 Customizable Bodycam as inputs. [Build and install](source/light-2.3.1/README.md). The downloads below are for the older hosts.
+
 ## Light 2.3.0 · Stable
 
 [One Key Light 7z](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/releases/download/light-v2.3.0/One-Key-Light-v2.3.0.7z) · [Unified Player Light Controls 7z](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/releases/download/light-v2.3.0/Unified-Player-Light-Controls-v2.3.0.7z) · [Release notes, source and checksums](https://github.com/ProfessorMaterialistic/GAMMA-Mod-Releases/releases/tag/light-v2.3.0)
